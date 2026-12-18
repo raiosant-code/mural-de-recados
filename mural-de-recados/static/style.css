@@ -1,0 +1,38 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+main { max-width: 640px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { margin: 0 0 4px; color: #0f766e; }
+.sub { margin: 0 0 20px; color: #475569; }
+form {
+  display: flex; flex-direction: column; gap: 10px;
+  background: #fff; padding: 16px; border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.1);
+}
+input, textarea {
+  padding: 10px; font: inherit; border: 1px solid #cbd5e1; border-radius: 6px;
+}
+button {
+  padding: 10px; font: inherit; font-weight: bold; cursor: pointer;
+  background: #0f766e; color: #fff; border: 0; border-radius: 6px;
+}
+button:hover { background: #115e59; }
+#aviso { margin: 0; color: #b91c1c; min-height: 1em; }
+.recado {
+  background: #fff; margin-top: 12px; padding: 14px; border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,.1); border-left: 5px solid #14b8a6;
+}
+.recado .topo { display: flex; justify-content: space-between; gap: 8px; }
+.recado strong { color: #0f766e; }
+.recado small { color: #64748b; }
+.recado p { margin: 8px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.apagar {
+  background: transparent; color: #b91c1c; padding: 0 4px; font-weight: normal;
+  text-decoration: underline;
+}
+.apagar:hover { background: transparent; color: #7f1d1d; }
+.vazio { text-align: center; color: #64748b; margin-top: 24px; }
